@@ -1,0 +1,26 @@
+# Local secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+**/secrets/
+
+# Dependencies and build artifacts
+node_modules/
+.venv/
+venv/
+__pycache__/
+*.pyc
+.godot/
+/dist/
+/build/
+*.log
+
+# Local editor and OS files
+.DS_Store
+Thumbs.db
+.idea/
+*.blend1
